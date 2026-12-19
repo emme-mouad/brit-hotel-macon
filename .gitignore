@@ -8,6 +8,12 @@ packages/
 *.cache
 *.pdb
 
+# --- Laravel ---
+# Dépendances (composer install) et configuration locale : jamais publiées
+site-laravel/vendor/
+site-laravel/node_modules/
+site-laravel/.env
+
 # --- Système ---
 Thumbs.db
 desktop.ini
